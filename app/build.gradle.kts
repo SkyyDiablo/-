@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.artem.greeting"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.artem.greeting"
         minSdk = 29
-        targetSdk = 35
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0.0"
     }
