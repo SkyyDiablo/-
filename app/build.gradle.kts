@@ -15,6 +15,14 @@ android {
     }
 }
 
+configurations.configureEach {
+    resolutionStrategy.force(
+        "androidx.core:core:1.15.0",
+        "androidx.core:core-ktx:1.15.0",
+        "org.jetbrains.kotlin:kotlin-stdlib:2.2.10"
+    )
+}
+
 dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib:2.2.10")
     implementation("com.kieronquinn.smartspacer:sdk-plugin:1.1.2")
