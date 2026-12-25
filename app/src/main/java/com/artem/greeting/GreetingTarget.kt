@@ -28,6 +28,7 @@ class GreetingTarget : SmartspacerTargetProvider() {
             smartspaceTargetId = "artem_greeting_$smartspacerId",
             headerAction = greetingAction,
             baseAction = greetingAction,
+            featureType = SmartspaceTarget.FEATURE_UNDEFINED,
             componentName = componentName
         )
 
@@ -43,6 +44,7 @@ class GreetingTarget : SmartspacerTargetProvider() {
                 smartspaceTargetId = "artem_history_${today}_$smartspacerId",
                 headerAction = historicalAction,
                 baseAction = historicalAction,
+                featureType = SmartspaceTarget.FEATURE_UNDEFINED,
                 componentName = componentName
             )
         }
