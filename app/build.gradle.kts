@@ -15,17 +15,14 @@ android {
     }
 }
 
-configurations.configureEach {
-    resolutionStrategy.force(
-        "androidx.core:core:1.15.0",
-        "androidx.core:core-ktx:1.15.0",
-        "org.jetbrains.kotlin:kotlin-stdlib:2.2.10"
-    )
+kotlin {
+    compilerOptions {
+        freeCompilerArgs.add("-Xskip-metadata-version-check")
+    }
 }
 
 dependencies {
-    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.2.10")
-    implementation("com.kieronquinn.smartspacer:sdk-plugin:1.1")
-    implementation("androidx.core:core-ktx:1.15.0")
+    implementation("com.kieronquinn.smartspacer:sdk-plugin:1.1.2")
+    implementation("androidx.core:core-ktx:1.19.0")
     implementation("androidx.work:work-runtime-ktx:2.10.0")
 }
